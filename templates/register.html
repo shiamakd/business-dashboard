@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <link rel="stylesheet" href="/static/auth.css"> -->
+    <title>Register Your Account</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Register</h1>
+        <!-- Registration Form -->
+         <div class="form">
+            <form action="/register" method="POST">
+                <!-- Email -->
+                <div class="email">
+                    <label for="email">Email</label>
+                    <br>
+                    <input type="email" name="email" id="email" autocomplete="off">
+                    <br>
+                </div>
+                <!-- First Name -->
+                <div class="first_name">
+                    <label for="first_name">First Name</label>
+                    <br>
+                    <input type="text" name="first_name" id="first_name" autocomplete="off">
+                    <br>
+                </div>
+                <!-- Last Name -->
+                 <div class="last_name">
+                    <label for="last_name">Last Name</label>
+                    <br>
+                    <input type="text" name="last_name" id="last_name" autocomplete="off">
+                    <br>
+                </div>
+                <!-- Business Name -->
+                 <div class="business_name">
+                    <label for="business_name">Business Name</label>
+                    <br>
+                    <input type="text" name="business_name" id="business_name" autocomplete="off">
+                    <br>
+                </div>
+                <!-- Password -->
+                <div class="password">
+                    <label for="password">Password</label>
+                    <br>
+                    <input type="password" name="password" id="password">
+                    <br>
+                </div>
+                <!-- Submit -->
+                <div class="submit">
+                    <input type="submit" value="Register Account" id="btn_register">
+                </div>
+            </form>
+        </div>
+        <h3>Already have an account? Log in <a href="{{url_for('login')}}" class="redirect">here</a></h3>
+    </div>
+</body>
+</html>
