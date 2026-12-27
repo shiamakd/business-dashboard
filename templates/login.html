@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <link rel="stylesheet" href="/static/auth.css"> -->
+    <title>Login To Your Account</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Login</h1>
+        <!-- Login Form -->
+        <div class="form">
+            <form action="/" method="POST">
+                <!-- Email -->
+                <div class="email">
+                    <input type="email" name="user_email" id="user_email" autocomplete="off" placeholder="Email">
+                    <br>
+                    <label for="email">Email</label>
+                    <br>
+                </div>
+                <!-- Password -->
+                <div class="password">
+                    <input type="password" name="password" id="password" placeholder="Password">
+                    <br>
+                    <label for="password">Password</label>
+                    <br>
+                </div>
+                <!-- Submit -->
+                <div class="submit">
+                    <input type="submit" value="Login" id="btn_login">
+                </div>
+            </form>
+        </div>
+        <h3>Don't have an account? Register <a href="{{url_for('register')}}" class="redirect">here</a></h3>
+    </div>
+</body>
+</html>
